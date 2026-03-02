@@ -1,0 +1,10 @@
+module(
+    name = "rules_dotnet_runtime",
+    version = "0.0.0",
+    compatibility_level = 1,
+)
+
+# Register toolchains
+register_toolchains(
+    "//dotnet:all",
+)
